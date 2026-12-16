@@ -27,6 +27,11 @@ Also: [LinkedIn Page](https://www.linkedin.com/company/144045910/) · [Instagram
 
 Showcase only: no source code, and not a university publication. → [Status, source &amp; terms](#status-source--terms)
 
+> [!IMPORTANT]
+> **Invite-only reading room: the full write-up of this project.** Design notes, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
+>
+> [![Request access](https://img.shields.io/badge/Request%20access-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already approved? Sign in →](https://img.shields.io/badge/Already%20approved%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/p6/)
+
 ## The problem
 
 Students in Tasmania read in many languages, and much of what they need to know about study, work and local life is scattered and in English. A small student team cannot research, check and translate it all. AI can help, but a publication that uses it must be able to say, for every piece:

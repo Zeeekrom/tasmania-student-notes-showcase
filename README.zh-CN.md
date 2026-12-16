@@ -27,6 +27,11 @@
 
 只是展示：不含源码，也不是大学的刊物。→ [状态、源码与条款](#状态源码与条款)
 
+> [!IMPORTANT]
+> **受邀资料室：这个项目的完整介绍。** 有本页没放的设计说明、数据和关键代码。第一次来请先申请，获批的邮箱才收得到登录验证码。
+>
+> [![申请查看](https://img.shields.io/badge/%E7%94%B3%E8%AF%B7%E6%9F%A5%E7%9C%8B-f0b44c?style=for-the-badge)](https://invite.evanh.dev/zh/request/) [![已获批准？登录 →](https://img.shields.io/badge/%E5%B7%B2%E8%8E%B7%E6%89%B9%E5%87%86%EF%BC%9F%E7%99%BB%E5%BD%95%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/zh/p6/)
+
 ## 要解决的问题
 
 塔州的学生读多种语言，而他们需要了解的学习、工作和本地生活信息很分散，大多是英文。一个小小的学生团队没办法把这些全部查清、核实、翻译。AI 能帮忙，但用了 AI 的刊物，必须能就每一篇回答：

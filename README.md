@@ -2,7 +2,17 @@
 
 **English** · [简体中文](README.zh-CN.md)
 
-A student publication for Tasmania in seven languages, made with a newsroom of AI agents in which a human editor approves every result.
+A student publication for Tasmania in seven languages, made with a newsroom of AI agents in which a human editor approves every result. **Has real readers**: three Weekly Brief issues published; the website is still a preview.
+
+| | |
+|---|---|
+| **Problem** | Students in Tasmania read in many languages, while what they need to know about study, work and local life is scattered and mostly in English. A small student team cannot research, check and translate it all, and a publication that uses AI must be able to say where each sentence came from and who approved it. |
+| **What I built** | A seven-language preview website (adapted from Ghost's open-source Headline theme), a weekly news video, and a newsroom of four AI agents that research, write and check, run on the Multica task board. A pixel office on the site replays their recorded test runs. |
+| **Key choice** | The agent that checks runs on a different company's model from the one that writes, and no agent can close its own work. Publishing is deliberately not automated: the human editor posts everything by hand. |
+| **Results** | Three issues published (5, 14 and 22 Nov 2026). Separate checks before posting fixed 9 points in issue 2, and 7 in the text and 15 in the video of issue 3. In one rehearsal on real news (15 Nov 2026), the first check flagged 4 of 19 claims; after one round of fixes all 19 had a source. |
+| **My part, AI's part** | AI coding agents (Codex at first, then mainly Claude Code) wrote the code and made the videos. I set the spec and the rules, decided how each result is checked, and accepted or rejected every change. Here, I read every issue before posting it by hand. |
+| **What went wrong, and limits** | In that rehearsal a hand-off between two agents failed silently and the run stalled for about 10 minutes until I stepped in; the hand-off format is now fixed. Limits: the three published issues were made with Claude Code sessions and a separate check, not by the four-agent newsroom; stories are in English only for now; translations and terms have not been reviewed by native speakers or a lawyer. |
+| **Tools** | Node.js · Multica · Claude Code · Codex · Azure App Service |
 
 <table>
 <tr>
